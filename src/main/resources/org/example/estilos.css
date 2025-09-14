@@ -1,0 +1,10 @@
+/* Clase .panel: aplica padding interno y borde azul a cada FlowPane */
+.panel {
+    -fx-padding: 10;                  /* Espacio interno de 10px */
+    -fx-border-style: solid inside;   /* Borde sólido dentro del contenedor */
+    -fx-border-width: 2;              /* Grosor del borde: 2px */
+    -fx-border-insets: 0;             /* Separación entre borde y contenido */
+    -fx-border-radius: 5;             /* Esquinas redondeadas de 5px */
+    -fx-border-color: blue;           /* Color del borde */
+
+}
